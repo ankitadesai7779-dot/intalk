@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Intalk UI and API Automation Suite" verbose="1">
+    <listeners>
+        <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+        <listener class-name="com.intalk.utils.AllureListener"/>
+        <listener class-name="com.intalk.utils.ExcelReportListener"/>
+        <listener class-name="com.intalk.utils.JiraListener"/>
+    </listeners>
+
+    <!-- UI Automation Test Suite -->
+    <test name="UI Automation - Login and User Module Tests">
+        <classes>
+            <class name="com.intalk.tests.LoginTest"/>
+            <class name="com.intalk.tests.UserModuleTest"/>
+            <class name="com.intalk.tests.CreateCampaignTest"/>
+            <class name="com.intalk.tests.EditCampaignTest"/>
+            <class name="com.intalk.tests.DeleteCampaignTest"/>
+        </classes>
+    </test>
+
+    <!-- API Automation Test Suite -->
+    <test name="API Automation - User and Auth API Tests">
+        <classes>
+            <class name="com.intalk.tests.UserApiTest"/>
+            <class name="com.intalk.api.SetMultipleAgentQueueApiTest"/>
+        </classes>
+    </test>
+</suite>

@@ -1,0 +1,20 @@
+target/
+*.class
+
+# Log files
+*.log
+
+# Allure reports
+allure-results/
+allure-report/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
